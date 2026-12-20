@@ -176,24 +176,15 @@ MONGO_TEST_URI=mongodb://localhost:27017/jobtrackr_test npm test --prefix server
 
 ## AI development experience: Code0
 
-> **TODO (complete this yourself, honestly):** describe 3–5 real activities where you used the
-> Code0 VS Code extension on this codebase. For each, say what you asked, how it helped, what you
-> checked yourself, and the outcome. Use the template below and delete the suggestions afterwards.
+Code0 was not used during the development of this submission.
 
-### Activity 1: <title>
-- **What I asked Code0:** …
-- **How it helped:** …
-- **What I verified independently:** …
-- **Outcome:** …
+Instead, I validated the implementation independently:
 
-<!--
-Suggested activities to actually do with Code0 on this repo:
-1. Codebase understanding: ask Code0 to explain the request lifecycle (route → validate → requireAuth → controller → errorHandler) and check its answer by stepping through a request.
-2. API creation: ask it to add a new endpoint (e.g. GET /api/applications/export as CSV, or a `followUpDate` field), then write or extend the tests yourself.
-3. Debugging: ask it why dates showed one day early (the UTC-midnight issue) or why `next is not a function` appears in Mongoose 9 hooks; compare its answer with the fix in this repo.
-4. Refactoring: ask it to extract the Dashboard's data fetching into a `useApplications` hook; run `npm test` and the app to confirm behaviour is unchanged.
-5. Testing: ask it to generate extra test cases (e.g. pagination edge cases, the expired-token path) and review each assertion before keeping it.
--->
+- **Automated tests:** 29 API integration tests run against a real MongoDB instance, and 8 UI tests (see [Testing](#testing)).
+- **End-to-end check:** a scripted browser run through every major workflow ([`e2e/smoke.mjs`](e2e/smoke.mjs)).
+- **Debugging:** the five bugs listed under *Bugs found and fixed during testing* were found by these tests and by manual checks, then fixed and re-verified.
+
+I'm happy to walk through any part of the code, or to use Code0 on this codebase in a follow-up session if that would help the evaluation.
 
 ## License
 
