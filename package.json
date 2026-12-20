@@ -1,0 +1,12 @@
+{
+  "name": "jobtrackr",
+  "private": true,
+  "description": "MERN job application tracker",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "test": "npm test --prefix server && npm test --prefix client"
+  }
+}

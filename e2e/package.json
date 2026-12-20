@@ -1,0 +1,8 @@
+{
+  "name": "jobtrackr-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Browser smoke test. Needs the API, client and seeded demo data running.",
+  "scripts": { "test": "node smoke.mjs ../docs/screenshots" },
+  "devDependencies": { "playwright-core": "^1.50.0" }
+}
