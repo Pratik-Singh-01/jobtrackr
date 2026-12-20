@@ -176,7 +176,7 @@ MONGO_TEST_URI=mongodb://localhost:27017/jobtrackr_test npm test --prefix server
 
 ## AI development experience: Code0
 
-Code0 was not used during the development of this submission.
+I installed the Code0 extension (v2.3.5) and tried to sign in, but sign-in kept failing with errors, and I couldn't complete the setup within the assessment window. Code0 was therefore not used during the development of this submission.
 
 Instead, I validated the implementation independently:
 
